@@ -70,8 +70,9 @@ export default function Research() {
               className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm dark:border-white/10 dark:bg-white/5"
               key={`${engagement.date}-${engagement.institution}`}
             >
-              <div className="grid grid-cols-2 gap-1 bg-slate-100 dark:bg-white/5">
-                {engagement.images.slice(0, 2).map((photo, index) => (
+              {engagement.images.length > 0 && (
+                <div className="grid grid-cols-2 gap-1 bg-slate-100 dark:bg-white/5">
+                  {engagement.images.slice(0, 2).map((photo, index) => (
                   <a
                     className={`group relative h-56 overflow-hidden ${engagement.images.length === 1 ? "col-span-2" : ""}`}
                     href={photo.src}
@@ -107,8 +108,9 @@ export default function Research() {
                       <span className="absolute bottom-3 left-3 rounded-full bg-navy/85 px-3 py-1 text-xs font-bold text-white backdrop-blur">Full event poster</span>
                     )}
                   </a>
-                ))}
-              </div>
+                  ))}
+                </div>
+              )}
               <div className="p-7">
                 <Building2 className="text-teal" aria-hidden="true" size={26} />
                 <p className="mt-5 text-sm font-bold uppercase tracking-[0.16em] text-teal">{engagement.format}</p>

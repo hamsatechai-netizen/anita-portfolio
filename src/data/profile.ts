@@ -321,6 +321,26 @@ export const researchAreas = ["Responsible AI", "Digital Phenotyping", "AI Gover
 
 export const speakingEngagements = [
   {
+    institution: "CMT Business School",
+    department: "BBA, BCA, BHM & PGDM student audience",
+    format: "Guest Lecture",
+    date: "2026-11-18",
+    dateLabel: "18 November - year not stated in source",
+    location: "Indira Vihar Auditorium",
+    title: "Business Analytics Shark Tank: From Real Data to Real Decisions",
+    description:
+      "A business analytics guest lecture focused on moving from classroom concepts to evidence-based decisions with real data. The session emphasized asking the right questions, interpreting evidence critically, and communicating conclusions clearly.",
+    themes: ["Business Analytics", "Real-World Data", "Evidence-Based Decisions", "Analytics & AI Careers"],
+    images: [],
+    responses: [
+      "The organiser highlighted the connection between classroom concepts and business practice",
+      "Student takeaways included critical thinking, reliable evidence, clear communication, and interest in analytics and AI careers"
+    ],
+    evidenceLinks: [
+      { label: "CMT Business School event recap", href: "https://www.linkedin.com/feed/update/urn:li:ugcPost:7539272460819636224/" }
+    ]
+  },
+  {
     institution: "Aditya University",
     department: "School of Computing - Department of Computer Applications",
     format: "Guest Lecture",
